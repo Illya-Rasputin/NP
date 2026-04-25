@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/TCP/">
+    <Project Path="TCP/Client/Client.csproj" />
+    <Project Path="TCP/Server/Server.csproj" />
+    <Project Path="TCP/TimeClient/TimeClient.csproj" />
+    <Project Path="TCP/TimeServer/TimeServer.csproj" />
+  </Folder>
+</Solution>
